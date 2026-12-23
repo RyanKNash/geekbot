@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+build/
+dist/
+
+# Testing and linting
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Django / Wagtail
+*.sqlite3
+media/
+staticfiles/
+local.py
+
+# JavaScript
+node_modules/
+
+# IDE
+.idea/
+.vscode/
+
+# Local runtime data
+*.log
